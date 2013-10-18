@@ -5,6 +5,6 @@ Welcome to the Mamba wiki! This space is for community and usage information. Fe
 
 ## People and Projects using Mamba
 
-* Mamba itself
-* [Alea Soluciones](https://github.com/aleasoluciones)
+* Mamba itself ;)
+* Several projects from [Alea Soluciones](https://github.com/aleasoluciones)
 * [Expectations Library](https://github.com/jaimegildesagredo/expects) from [Jaime Gil de Sagredo](https://github.com/jaimegildesagredo)
